@@ -1,27 +1,27 @@
 {
   "name": "Tra cứu lỗi bản vẽ",
   "short_name": "Lỗi bản vẽ",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "orientation": "landscape",
   "background_color": "#edf2f7",
   "theme_color": "#172033",
   "icons": [
     {
-      "src": "/apple-touch-icon.png",
+      "src": "apple-touch-icon.png",
       "sizes": "180x180",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/pwa-icon-192.png",
+      "src": "pwa-icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/pwa-icon-512.png",
+      "src": "pwa-icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
